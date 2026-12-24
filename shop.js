@@ -54,16 +54,16 @@ function shop(root){
  let next=()=>{};const after=()=>next(),walk=(n,fn)=>{if(phase==='walk')return;const list=TRIPS.slice(sold,sold+n);next=fn;bar.querySelectorAll('.pb').forEach(b=>b.disabled=true);if(still){wait?.remove();wait=null;instant(n);fn();return}phase='walk';send(list,n>1?(small?400:470):(small?300:430))};
  const home=root.dataset.shop==='home';
  const go={
-  one(){walk(1,()=>say('All three say “Mine!”','But the shop sold only one loaf. Each ad counted it as its own.',[['Send nine more','nine','hot']]))},
-  nine(){walk(9,()=>say('20 claimed. 10 sold.','So which ad really works? The shop can\'t tell from these numbers.',[['Count again with Atyaf','fair','hot']]))},
+  one(){walk(1,()=>say('All three say “Mine!”','The shop sold one loaf, but each ad reports a sale.',[['Send nine more','nine','hot']]))},
+  nine(){walk(9,()=>say('20 claimed. 10 sold.','Ad platforms double count like this, so a shop can\'t tell which ad to keep.',[['Count again with Atyaf','fair','hot']]))},
   fair(){if(phase!=='idle')return;claims=0;ads.forEach((a,i)=>{claims+=FAIR[i];a.items.forEach((o,n)=>{if(n<FAIR[i])return;if(still){o.g.remove();o.dead=1}else{o.out=1;o.vy=-240-n*20;o.vx=(n%2?1:-1)*(50+n*8);o.vr=(n%2?1:-1)*160}});a.items=a.items.filter(o=>!o.dead)});
    nums();cl.previousSibling.textContent='Atyaf says';cl.parentNode.classList.add('ok');ads[1].mad=1;start();
-   say('Now it adds up',home?'The search ad helped most. I designed Atyaf to show shops exactly that.':'The search ad helped most. That\'s what Atyaf shows a shop.',home?[['See Atyaf','atyaf.html','hot'],['Play again','reset','o']]:[['See the real page','down','hot'],['Play again','reset','o']])},
+   say('Now it adds up',home?'Each sale is counted once, and Search did the most work. That\'s the idea behind Atyaf.':'Each sale is counted once, and Search did the most work.',home?[['See Atyaf','atyaf.html','hot'],['Play again','reset','o']]:[['See the real page','down','hot'],['Play again','reset','o']])},
   down(){root.closest('.s').nextElementSibling.scrollIntoView({behavior:still?'auto':'smooth'})},
   reset(){ads.forEach(a=>{a.items.forEach(o=>o.g.remove());a.items=[];a.say=0});birds.forEach(b=>b.g.remove());birds=[];sold=claims=0;phase='idle';cl.previousSibling.textContent='Ads say';cl.parentNode.classList.remove('ok');nums();intro(1)}
  };
  function instant(n){for(let k=0;k<n;k++){const trip=[...TRIPS[sold]].map(Number);sold++;trip.forEach((v,i)=>{if(v){claims++;const o=drop(i);o.y=o.to;put(o)}})}nums()}
- const WX=small?6:24;let wait;const intro=anim=>{wait?.remove();wait=el(flock,'g',{transform:`translate(${WX} ${gy}) scale(${L.b})`});Crew.pigeon(wait).pose(.12,false);say('Who sold the bread?','Each pigeon passes some ads, then buys one loaf.',[['Send a pigeon','one','hot']],anim)};
+ const WX=small?6:24;let wait;const intro=anim=>{wait?.remove();wait=el(flock,'g',{transform:`translate(${WX} ${gy}) scale(${L.b})`});Crew.pigeon(wait).pose(.12,false);say('Who sold the bread?','A pigeon sees a few ads, then buys one loaf.',[['Send a pigeon','one','hot']],anim)};
  Play.on(bar,go);
  // the street works as a button too: pressing it does the next step
  sc.addEventListener('click',()=>bar.querySelector('button.hot:not([disabled])')?.click());

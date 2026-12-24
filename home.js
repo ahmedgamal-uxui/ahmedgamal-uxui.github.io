@@ -1,10 +1,10 @@
 {
 const P=[
- {id:'atyaf',t:'Atyaf',s:'Web app case study, 2026',d:'Shows small shops which ads really bring them sales.',pic:'atyaf-dash.webp',alt:'Atyaf overview: revenue, biggest movers and a headline that says what changed'},
- {id:'coil',t:'COIL',s:'Arabic website for car maintenance',d:'98 services, booked in three steps. I was the product designer.',pic:'coil-home-d.webp',phone:'coil-signk-m.webp',alt:'COIL in Arabic, in dark mode: the red octagon on a laptop, and the lit storefront sign on a phone',live:['coil.sa','https://coil.sa']},
- {id:'dhai',t:'Dhai',s:'Arabic app for solar homes, 2025',d:'Finds the solar panel that stopped, then books the repair. Product designer in a team of five.',tels:['dhai-panel.webp','dhai-home.webp','dhai-wallet.webp'],alt:'Three Dhai screens in Arabic: a panel that stopped, the energy used today, and the wallet'},
- {id:'sara',t:'Sara Alluhaibi',s:'Arabic portfolio for a developer',d:'A site she can update herself, with no code.',pic:'sara-home-d.webp',phone:'sara-work-m.webp',alt:'Sara Alluhaibi portfolio in Arabic: a waving 3D character on a laptop, and the project folders on a phone',live:['saraeng.site','https://saraeng.site']},
- {id:'donatella',t:'Donatella',s:'Donut ordering app, 2026',d:'Tells you when your favourite donut is back.',tels:['dona-donut.webp','dona-home.webp','dona-cart.webp'],wire:1,alt:'Three Donatella screens, drawn over the wireframes they came from: one donut, the home screen and the cart'}
+ {id:'atyaf',t:'Atyaf',s:'Web app case study, 2026',d:'Checks what ad platforms claim against a store\'s real orders.',pic:'atyaf-dash.webp',alt:'Atyaf overview: revenue, biggest movers and a headline that says what changed'},
+ {id:'coil',t:'COIL',s:'Arabic website for car maintenance',d:'I organised 98 services into a booking with three steps.',pic:'coil-home-d.webp',phone:'coil-signk-m.webp',alt:'COIL in Arabic, in dark mode: the red octagon on a laptop, and the lit storefront sign on a phone',live:['coil.sa','https://coil.sa']},
+ {id:'dhai',t:'Dhai',s:'Arabic app for solar homes, 2025',d:'From a stopped panel to a booked repair. I was a product designer in a team of five.',tels:['dhai-panel.webp','dhai-home.webp','dhai-wallet.webp'],alt:'Three Dhai screens in Arabic: a panel that stopped, the energy used today, and the wallet'},
+ {id:'sara',t:'Sara Alluhaibi',s:'Arabic portfolio for a developer',d:'She adds and edits her projects herself, without code.',pic:'sara-home-d.webp',phone:'sara-work-m.webp',alt:'Sara Alluhaibi portfolio in Arabic: a waving 3D character on a laptop, and the project folders on a phone',live:['saraeng.site','https://saraeng.site']},
+ {id:'donatella',t:'Donatella',s:'Donut ordering app, 2026',d:'Six of seven people wanted to know what\'s available, so the app tells them.',tels:['dona-donut.webp','dona-home.webp','dona-cart.webp'],wire:1,alt:'Three Donatella screens, drawn over the wireframes they came from: one donut, the home screen and the cart'}
 ];
 const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const list=document.getElementById('list');
@@ -45,11 +45,11 @@ function scrollDraw(){
 
 // skills stack
 const SK=[
- ['Product design','Atyaf: from research to a tested prototype.','atyaf-dash.webp','atyaf.html'],
+ ['Product design','Atyaf, from the first survey to a tested prototype.','atyaf-dash.webp','atyaf.html'],
  ['UX research','42 surveys, 5 interviews, 86 notes.','','atyaf.html#research'],
- ['UI design','Every alert ends in a clear next step.','atyaf-alerts.webp','atyaf.html#decisions'],
- ['Design systems','One set of variables, light and dark.','atyaf-themes.webp','atyaf.html#system'],
- ['Prototyping','Five people tried it before any code.','atyaf-test.webp','atyaf.html#test'],
+ ['UI design','Alerts that say what changed, what it costs and what to do.','atyaf-alerts.webp','atyaf.html#decisions'],
+ ['Design systems','46 semantic variables behind light and dark.','atyaf-themes.webp','atyaf.html#system'],
+ ['Prototyping','843 links in Figma, tested with five people.','atyaf-test.webp','atyaf.html#test'],
  ['Web design','COIL and Sara Alluhaibi, both live.','coil-services-d.webp','coil.html']];
 const skl=document.getElementById('skl'),say=document.getElementById('say'),skills=document.getElementById('skills');
 skl.innerHTML=SK.map(([t,d,,u],i)=>`<li style="--i:${i}"><a href="${u}">${esc(t)}<span class="vh">: ${esc(d)}</span></a></li>`).join('');
@@ -74,11 +74,11 @@ function skillsScroll(){
 
 // process cards, pinned sideways
 const ST=[
- ['Listen','I ask the people who will use it where they get stuck.','42 surveys and 5 interviews.','86 notes, four themes'],
- ['Map','Flows and wireframes first. Colour comes later.','seven credit models became four.','Seven models, four kept'],
- ['Design','Every screen and every state, errors included.','50+ screens, light and dark.','50+ screens, light and dark'],
- ['Test','Real people try it. I fix what trips them up.','21 of 25 tasks done with no help.','21 of 25 tasks, no help'],
- ['Hand off','Specs and a walk-through for the developers.','one change reaches every screen.','One variable, every screen']];
+ ['Listen','I talk to the people who\'ll use it and find where they get stuck.','42 surveys and 5 interviews.','86 notes, four themes'],
+ ['Map','I settle flows and structure in wireframes before any colour.','I cut seven attribution models to four.','Seven models, four kept'],
+ ['Design','I design every state too: empty, loading, offline and errors.','50+ screens, light and dark.','50+ screens, light and dark'],
+ ['Test','I watch people use it, then change what stopped them.','21 of 25 tasks finished without help.','21 of 25 tasks without help'],
+ ['Hand off','Developers get specs, variables and a walk-through.','one variable change updates every screen.','One variable, every screen']];
 // each picture is the Atyaf number itself: 86 marks, 7 lines, 52 frames, 25 dots
 const C='currentColor',DR=[
  ()=>{const g=[24,22,20,20];let n=0,o='';g.forEach((k,q)=>{for(let i=0;i<k;i++,n++){const a=n*2.4,x=8+q*61+(i%5)*10,y=18+Math.floor(i/5)*13;o+=`<rect class="note" x="${x}" y="${y}" width="8" height="10" rx="1.5" fill="${C}" style="--n:${n};--dx:${(Math.sin(a*5.1)*70).toFixed(0)}px;--dy:${(Math.cos(a*3.3)*46).toFixed(0)}px;--a:${(Math.sin(a)*70).toFixed(0)}deg"/>`}});return o},

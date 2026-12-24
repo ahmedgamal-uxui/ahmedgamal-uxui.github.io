@@ -35,7 +35,7 @@ h1 .l:nth-child(2)>span{animation-delay:.07s}h1 .l:nth-child(3)>span{animation-d
 @media(max-width:900px){
  #hero{height:auto;min-height:100svh;justify-content:flex-start;padding-top:84px;padding-bottom:28px}
  h1{font-size:clamp(50px,17.200vw,150px)}
- .room{display:block;height:min(74vw,560px);flex:none;margin-top:11.5vw}
+ .room{display:block;height:min(74vw,30svh,560px);flex:none;margin-top:min(11.5vw,5svh)}
  .intro{order:1;max-width:32em;margin-top:12px}
  .tag{font-size:13px;padding:7px 11px;left:103%;bottom:66%;transform-origin:0 100%}
  .pause{right:4px;bottom:22px}

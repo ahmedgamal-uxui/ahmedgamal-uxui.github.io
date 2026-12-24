@@ -23,12 +23,12 @@ if($('#order .in')){const r=$('#order .in');
 
 // the overview, explained twice: for everyone, and for people who buy ads for a living
 if($('#overview .in')){const r=$('#overview .in');
- const N=[[47.5,20.5,'The news comes first','One sentence says what changed: customers from Meta now cost 41% more.','Meta\'s cost per new customer is up 41% on the previous 28 days.'],
-  [30.6,45,'Money that really came in','Customers paid $155,700. The ad apps claim $206,500.','Store orders, not platform conversions. That removes $50,800 of double counting.'],
+ const N=[[47.5,20.5,'The headline is the finding','One sentence says what changed: customers from Meta now cost 41% more.','Meta\'s cost per new customer is up 41% on the previous 28 days.'],
+  [30.6,45,'Real revenue','Customers paid $155,700. The ad apps claim $206,500.','Store orders, not platform conversions. That removes $50,800 of double counting.'],
   [16.5,50.5,'Is the ad money worth it?','Each $1 spent on ads brought in $3.86.','Blended ROAS is 3.86x, down 0.16 on the previous period.'],
-  [16.5,71,'The price of one new shopper','One new customer costs $33.25 in ads. Last month it was $29.80.','Blended cost per new customer, up 11.6%.'],
-  [83.5,87,'What it doesn\'t know','It can trace 96.1% of the money. It never guesses the rest.','96.1% of revenue is matched to a channel. The rest is marked &ldquo;no source&rdquo;.']];
- r.innerHTML=`<div class="ov"><div class="tx2"><h2>The page I designed</h2><p>Tap a number to see what it says.</p><div class="who" role="group" aria-label="Explain it in"><button type="button" aria-pressed="true">Simple</button><button type="button" aria-pressed="false">For marketers</button></div><div class="ntc" role="status"></div></div><div class="shot">${mac(pic('atyaf-dash.webp','Atyaf overview page for a sample shop, with revenue, ad spend and the next change to make','big'))}${N.map((d,i)=>`<button type="button" class="pdot" style="left:${d[0]}%;top:${d[1]}%" aria-label="${i+1}: ${d[2]}">${i+1}</button>`).join('')}</div></div>`;
+  [16.5,71,'The cost of a new customer','One new customer costs $33.25 in ads. Last month it was $29.80.','Blended cost per new customer, up 11.6%.'],
+  [83.5,87,'What it doesn\'t know','It can trace 96.1% of the money, and it labels the rest instead of guessing.','96.1% of revenue is matched to a channel. The rest is marked &ldquo;no source&rdquo;.']];
+ r.innerHTML=`<div class="ov"><div class="tx2"><h2>The overview page</h2><p>Tap a number to see what it tells the owner.</p><div class="who" role="group" aria-label="Explain it in"><button type="button" aria-pressed="true">Simple</button><button type="button" aria-pressed="false">For marketers</button></div><div class="ntc" role="status"></div></div><div class="shot">${mac(pic('atyaf-dash.webp','Atyaf overview page for a sample shop, with revenue, ad spend and the next change to make','big'))}${N.map((d,i)=>`<button type="button" class="pdot" style="left:${d[0]}%;top:${d[1]}%" aria-label="${i+1}: ${d[2]}">${i+1}</button>`).join('')}</div></div>`;
  const note=r.querySelector('.ntc'),dots=[...r.querySelectorAll('.pdot')],who=[...r.querySelectorAll('.who button')];let i=0,w=0;
  r.querySelector('.lid').append(...dots);
  const set=()=>{dots.forEach((d,j)=>d.setAttribute('aria-pressed',i===j));who.forEach((d,j)=>d.setAttribute('aria-pressed',w===j));note.innerHTML=`<b>${i+1}</b><div><h3>${N[i][2]}</h3><p>${N[i][3+w]}</p></div>`;note.classList.remove('fresh');void note.offsetWidth;note.classList.add('fresh')};
@@ -41,8 +41,8 @@ if($('#decisions .in')){const r=$('#decisions .in');
  const tx=r.querySelector('.tx'),box=r.querySelector('.callbox');
  const go={leave(){say(tx,'You lose $5,350','That\'s the extra cost of waiting, for about the same number of customers.',[['Stop Meta','stop','o'],['Move $2,000','move','hot']])},
   stop(){say(tx,'Fewer people come','Some shoppers first hear about the shop from a Meta ad.',[['Leave it','leave','o'],['Move $2,000','move','hot']])},
-  move(){box.classList.add('on');say(tx,'81 customers, not 37','The same $2,000 goes further on Google. The owner decides.',[['See the screen','back','o']])},
-  back(){box.classList.remove('on');say(tx,'It says what to do','Every alert ends in a next step, not just a chart.',[['Choose again','again','o']])},
+  move(){box.classList.add('on');say(tx,'81 customers, not 37','The same $2,000 goes further on Google. Atyaf suggests it, and the owner decides.',[['See the screen','back','o']])},
+  back(){box.classList.remove('on');say(tx,'The alert suggests a move','Four of the five people I interviewed asked for a next step, so every alert ends with one.',[['Choose again','again','o']])},
   again(){intro()}};
  const intro=()=>{box.classList.remove('on');say(tx,'What would you do?','A new customer from Meta cost you $38. Now it\'s $54.',[['Leave it','leave','o'],['Stop Meta','stop','o'],['Move $2,000 to Google','move','o']])};intro();on(tx,go);
 }
@@ -61,7 +61,7 @@ if($('#test .in')){const r=$('#test .in');r.innerHTML='<div class="plx"><div cla
  let run=false,t=0;const place=b=>b.g.setAttribute('transform',`translate(${f(b.x)} ${f(b.y+(b.lift||0))}) scale(${K})`);
  const home=()=>{t=0;birds.forEach(b=>{b.x=small?20+((b.end*7)%180):40+((b.ph*1000)%360);b.lift=0;b.st=0;b.g.style.opacity=1;b.m.style.opacity=0;b.left=false})};
  const start0=()=>{birds.forEach((b,n)=>{b.x=(small?28:46)+(4-n%5)*(small?0:0)+(n%5)*(small?50:86)});birds.forEach(b=>{Crew.step(1);b.b.pose(b.ph,false);b.lift=0;b.st=0;b.m.style.opacity=0;b.g.style.opacity=1;place(b)})};
- const finish=()=>{run=false;say(tx,'21 of 25 made it','Three needed a hint and one gave up. So I fixed those screens.',[['What I changed','fix','hot'],['Run it again','go','o']])};
+ const finish=()=>{run=false;say(tx,'21 of 25 made it','Three attempts needed a hint and one ended early, so I changed those screens.',[['What I changed','fix','hot'],['Run it again','go','o']])};
  const go2=loop(dt=>{t+=dt;let busy=false;Crew.step(dt*12);for(const b of birds){
    if(b.st===0){busy=true;const s=Math.min(b.v*dt,b.end-b.x);b.x+=s;b.ph+=s/(89.6*K);b.b.pose(b.ph,false);if(b.x>=b.end-.5){b.st=1;b.w=t;if(b.k!=='a')b.m.style.opacity=1}}
    else if(b.k==='g'&&b.st<3){busy=true;if(t-b.w>1){if(b.st===1){b.st=2;b.b.hop()}b.x-=260*dt;b.lift=(b.lift||0)-330*dt;b.b.pose(b.ph,true);if(b.y+b.lift<-60){b.st=3;b.g.style.opacity=0}}}
@@ -70,6 +70,6 @@ if($('#test .in')){const r=$('#test .in');r.innerHTML='<div class="plx"><div cla
  const go={go(){if(run)return;run=true;tx.querySelectorAll('.pb').forEach(b=>b.disabled=true);
    if(still){birds.forEach(b=>{b.x=b.end;if(b.k==='g')b.g.style.opacity=0;if(b.k==='h')b.m.style.opacity=1;place(b)});finish();return}start0();go2()},
   fix(){location.hash='';location.hash='failed'}};
- say(tx,'Then people tried it','Five people, five tasks each. One pigeon for each try.',[['Let them try','go','hot']]);on(tx,go);start0();
+ say(tx,'Tested with five people','Each person did five tasks on the prototype. One pigeon is one attempt.',[['Run the test','go','hot']]);on(tx,go);start0();
 }
 }

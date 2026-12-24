@@ -3,7 +3,7 @@
 const crt=document.getElementById('crt');new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){crt.classList.add('lit');o.disconnect()}}),{threshold:.4}).observe(crt);
 const CV=`Ahmed Gamal
 Product Designer
-Cairo, Egypt | ahmedgamal2883@gmail.com
+Egypt | ahmedgamal2883@gmail.com
 Behance: behance.net/ahmed2883 | LinkedIn: linkedin.com/in/ahmed-gamal-63b163388
 
 SUMMARY

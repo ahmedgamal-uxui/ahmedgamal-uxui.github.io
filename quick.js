@@ -2,10 +2,10 @@
 const SEC=6000,still=matchMedia('(prefers-reduced-motion:reduce)').matches,M=Parts.mac,T=Parts.tel,trio=a=>`<span class="trio">${a.map(f=>T(f,'')).join('')}</span>`;
 // background, text, clock colour, title, line, picture
 const S=[
- ['#FAEDE6','#1F1612','#F0420E','I\'m Ahmed. I design products in Arabic and English.','Product designer in Cairo, working remotely.',trio(['dhai-home.webp','dona-dark2.webp','coil-signk-m.webp'])],
- ['#1F1612','#FFF8F4','#F0420E','I ask people first, and test after.','For Atyaf: 42 surveys, 5 interviews and a test with five people.',M('atyaf-dash.webp','')],
+ ['#FAEDE6','#1F1612','#F0420E','I\'m Ahmed. I design products in Arabic and English.','Product designer in Egypt, working remotely.',trio(['dhai-home.webp','dona-dark2.webp','coil-signk-m.webp'])],
+ ['#1F1612','#FFF8F4','#F0420E','I start with research and test before handoff.','On Atyaf: 42 surveys, 5 interviews and a usability test with five people.',M('atyaf-dash.webp','')],
  ['#F0420E','#1F1612','#FFF8F4','98 services, booked in three steps.','COIL\'s Arabic website, live at coil.sa.',`<span class="duo">${M('coil-home-d.webp','')}${T('coil-signk-m.webp','')}</span>`],
- ['#F3D3C4','#1F1612','#C93507','Apps that say what to do next.','Dhai finds the solar panel that stopped, then books the repair.',trio(['dhai-panels.webp','dhai-panel.webp','dhai-service.webp'])]
+ ['#F3D3C4','#1F1612','#C93507','When something breaks, the app says what to do.','Dhai names the solar panel that stopped, then helps book the repair.',trio(['dhai-panels.webp','dhai-panel.webp','dhai-service.webp'])]
 ];
 const MAIL='ahmedgamal2883@gmail.com';
 const ic=(d,c='')=>`<svg class="${c}" viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`;

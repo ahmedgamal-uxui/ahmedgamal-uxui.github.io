@@ -3,7 +3,7 @@
 const {say,on,art,loop,tap,text,still,el,shape,stroke}=Play,{clamp,lerp,f,INK,PAPER,RED,TINT}=Crew,$=s=>document.querySelector(s);
 const mac=p=>`<span class="mac"><span class="lid">${p}</span></span>`;
 
-if($('#groups .in')){const r=$('#groups .in'),G=[['Engine',81,'Mechanical','The biggest group, so it has a search box.'],['Oil',13,'Oils','Each one shows its price and how long it takes.'],['AC',2,'AC and electrical','Two services, so nothing to search.'],['Hybrid battery',2,'Hybrid','A red tag says only the main branch does it.']];
+if($('#groups .in')){const r=$('#groups .in'),G=[['Engine',81,'Mechanical','It\'s the biggest group, so it has its own search.'],['Oil',13,'Oils','Each one shows its price and how long it takes.'],['AC',2,'AC and electrical','Only two services, so they show at once.'],['Hybrid battery',2,'Hybrid','A red tag says only the main branch does it.']];
  r.innerHTML=`<div class="plx"><div class="tx"></div><div><div class="callbox cb2"><div class="sc"></div><div class="race real">${mac(pic('coil-groups-d.webp','COIL home page in Arabic with four photo cards: oils, mechanical, AC and electrical, and hybrid','big'))}</div></div><div class="n98" aria-hidden="true">${G.map((g,i)=>`<span data-g="${i}">${'<i></i>'.repeat(g[1])}</span>`).join('')}</div></div></div>`;
  const tx=r.querySelector('.tx'),box=r.querySelector('.callbox'),dots=r.querySelector('.n98'),svg=art(r.querySelector('.sc'),900,500,'A car with its hood open. Tap the engine, the oil, the air conditioning or the battery.');
  const gy=450;stroke(svg,`M10 ${gy}Q300 ${gy-5} 520 ${gy}T890 ${gy}`,3);
@@ -37,12 +37,12 @@ if($('#groups .in')){const r=$('#groups .in'),G=[['Engine',81,'Mechanical','The 
   shake=1;if(i===0)hood.setAttribute('transform','rotate(43 336 268) translate(-4 -2)');if(i===1)pud.setAttribute('opacity',.0),drip.setAttribute('opacity',0);if(i===2)wind=1.4;if(i===3)bolt.setAttribute('opacity',1);
   dots.dataset.on=i;const all=done.size===4;
   say(tx,`98 down to ${G[i][1]}`,`${G[i][2]}. ${G[i][3]}`,[...btns(),...(all?[['See the real page','real','hot']]:[])]);tx.querySelector('.go').classList.add('four');if(first&&still)run()}
- on(tx,{pick,real(){box.classList.add('on');say(tx,'Four clear doors','One tap opens the right group.',[['Back to the car','car','o']])},car(){pick(0)}});
- say(tx,'What\'s wrong?','COIL has 98 services. Tap a problem to find yours.',btns());tx.querySelector('.go').classList.add('four');driver.pose(.02,true);
+ on(tx,{pick,real(){box.classList.add('on');say(tx,'Four ways into the list','Each photo on the home page opens the list on that group.',[['Back to the car','car','o']])},car(){pick(0)}});
+ say(tx,'What\'s wrong?','COIL offers 98 services. Tap a problem to narrow them down.',btns());tx.querySelector('.go').classList.add('four');driver.pose(.02,true);
 }
 
 if($('#day-night .in')){const r=$('#day-night .in');
- r.innerHTML=`<div class="plx"><div class="tx"><h2>Turn on the sign</h2><p>In dark mode, the shop sign lights up. Move the clock.</p><div class="dial"><svg viewBox="-60 -60 120 120" aria-hidden="true"></svg><label><output></output><span class="vh">Time</span><input type="range" min="16" max="23" step=".05" value="16.5"></label></div><p class="sm" role="status"></p></div>${mac(`<span class="nite">${pic('coil-sign-d.webp','The COIL storefront sign behind the words Trust without limits, by day','big')}${pic('coil-signk-d.webp','The same sign lit up at night','big')}</span>`)}</div>`;
+ r.innerHTML=`<div class="plx"><div class="tx"><h2>Turn on the sign</h2><p>In dark mode, the site lights up COIL\'s real storefront sign. Move the clock to see it.</p><div class="dial"><svg viewBox="-60 -60 120 120" aria-hidden="true"></svg><label><output></output><span class="vh">Time</span><input type="range" min="16" max="23" step=".05" value="16.5"></label></div><p class="sm" role="status"></p></div>${mac(`<span class="nite">${pic('coil-sign-d.webp','The COIL storefront sign behind the words Trust without limits, by day','big')}${pic('coil-signk-d.webp','The same sign lit up at night','big')}</span>`)}</div>`;
  const s=r.querySelector('.dial svg'),inp=r.querySelector('input'),out=r.querySelector('output'),st=r.querySelector('.sm'),n=r.querySelector('.nite img+img');
  el(s,'circle',{r:54,fill:PAPER,stroke:RED,'stroke-width':6});for(let i=0;i<12;i++)el(s,'path',{d:'M0 -46V-40',stroke:INK,'stroke-width':3.4,'stroke-linecap':'round',transform:`rotate(${i*30})`});const hh=el(s,'path',{d:'M0 4V-24',stroke:INK,'stroke-width':6,'stroke-linecap':'round'}),mm=el(s,'path',{d:'M0 6V-36',stroke:RED,'stroke-width':4,'stroke-linecap':'round'});el(s,'circle',{r:5,fill:INK});
  let word='';const set=()=>{const v=+inp.value,h=Math.floor(v),m=Math.floor((v-h)*60/5)*5;out.textContent=`${h-12}:${String(m).padStart(2,0)} PM`;inp.setAttribute('aria-valuetext',out.textContent);inp.style.setProperty('--p',(v-16)/7);hh.setAttribute('transform',`rotate(${f(v*30)})`);mm.setAttribute('transform',`rotate(${f(v*360)})`);const k=clamp((v-17.6)/1.5);n.style.opacity=k;const w=v>=22.9?'Eleven. The shop closes.':k>.5?'Night. The sign is on.':'Daylight. The sign is off.';if(w!==word)st.textContent=word=w};
@@ -54,8 +54,8 @@ if($('#logbook .in')){const r=$('#logbook .in');
  const tx=r.querySelector('.tx'),b=r.querySelector('.book button');let n=0;
  const hit=(x,y)=>{n++;const s=el(b,'svg',{class:'stamp',viewBox:'-60 -60 120 120','aria-hidden':'true'});s.style.cssText=`left:${x}%;top:${y}%;--r:${((n*47)%50)-25}deg`;el(s,'path',{d:'M-22 -54H22L54 -22V22L22 54H-22L-54 22V-22Z',fill:'none',stroke:RED,'stroke-width':6,'stroke-linejoin':'round'});el(s,'path',{d:'M-18 -44H18L44 -18V18L18 44H-18L-44 18V-18Z',fill:'none',stroke:RED,'stroke-width':2.4});text(s,0,11,'DONE',31,{fill:RED,'font-weight':900});
   if(b.children.length>9)b.firstChild.remove();
-  if(n===1)say(tx,'Every job, stamped','That\'s the promise the about page makes.');};
+  if(n===1)say(tx,'Every job, stamped','COIL records and stamps every job, so the page does the same.');};
  b.addEventListener('click',e=>{const q=b.getBoundingClientRect(),key=!e.detail;hit(key?30+(n*17)%50:clamp((e.clientX-q.left)/q.width*100,7,93),key?35+(n*23)%40:clamp((e.clientY-q.top)/q.height*100,10,90))});
- say(tx,'Stamp the logbook','The about page looks like a car\'s logbook. Tap to stamp it.');
+ say(tx,'Stamp the logbook','I built the about page around a workshop logbook. Tap to stamp it.');
 }
 }

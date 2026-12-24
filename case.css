@@ -147,3 +147,5 @@ body:has(.top.red) nav:not(.back-nav) .logo path{stroke:var(--paper)}
 @media (max-width:760px){.s h2,.s h2.m{font-size:min(56px,10.6vw)}}
 
 .tgo{margin:26px 0 0}.top.ink{--fg:var(--paper);--on:var(--ink)}.tgo .pb svg{width:17px;height:17px}.facts{grid-template-columns:none;grid-auto-flow:column}@media (max-width:760px){.facts{grid-auto-flow:row;grid-template-columns:repeat(2,minmax(0,1fr))}.tgo{margin-top:20px}.facts{margin-top:28px}}
+.top.red .facts dt{opacity:1}.key span{display:inline-flex;align-items:center;white-space:nowrap}
+body:has(.top.ink) nav:not(.back-nav) .pill:hover{background:var(--blush,#F3D3C4)!important}

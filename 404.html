@@ -7,14 +7,124 @@
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#FAEDE6">
 <title>Page not found, Ahmed Gamal</title>
-<meta name="description" content="The page shown for a broken link on Ahmed Gamal's portfolio. A drawn pigeon stands beside links back to the home page and the work folders.">
+<meta name="description" content="This link is broken. The work is still here.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Crect width='30' height='30' rx='7' fill='%23FAEDE6'/%3E%3Cpath d='M5 24C10 6 20 6 25 24' fill='none' stroke='%23F0420E' stroke-width='4' stroke-linecap='round'/%3E%3Crect x='11' y='6' width='8' height='8' fill='%23FFF8F4' stroke='%231F1612' stroke-width='2.4'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap">
-<link rel="stylesheet" href="base.css">
-<link rel="stylesheet" href="dev.css">
-<link rel="stylesheet" href="lost.css">
+<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:Archivo;font-weight:100 900;font-stretch:62% 125%;font-display:swap;src:url(fonts/archivo.woff2) format('woff2')}
+:root{color-scheme:light;--bg:#FAEDE6;--paper:#FFF8F4;--ink:#1F1612;--mute:#5E4A40;--red:#F0420E;--red-t:#C93507;--e:cubic-bezier(.16,1,.3,1)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scrollbar-color:var(--ink) var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 "Archivo",system-ui,sans-serif;font-stretch:100%;overflow-x:clip;-webkit-font-smoothing:antialiased}
+::selection{background:var(--red);color:var(--paper)}
+a,button{color:inherit;font:inherit;-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:12px;top:-60px;z-index:50;background:var(--ink);color:var(--paper);padding:10px 16px;border-radius:99px;text-decoration:none}
+.skip:focus{top:12px}
+
+/* nav */
+nav{position:absolute;inset:0 0 auto;z-index:20;display:flex;align-items:center;justify-content:space-between;padding:20px clamp(16px,4vw,56px)}
+.back-nav{position:fixed;background:var(--bg);padding-block:8px;transform:translateY(-105%);z-index:40}
+.back-nav.show{transform:none}.back-nav.slide{transition:transform .28s var(--e)}
+.logo{display:flex;align-items:center;gap:8px;text-decoration:none;font-weight:900;font-stretch:80%;font-size:26px;letter-spacing:-.01em;min-height:44px}
+.logo svg{width:30px;height:30px}
+.links{display:flex;align-items:center;gap:6px}
+.links a{min-height:44px;display:inline-flex;align-items:center;padding:0 14px;border-radius:99px;text-decoration:none;font-weight:600;font-size:16px;transition:background .2s}
+.links a:hover{background:#1F161212}
+.pill{background:var(--ink);color:var(--paper);gap:10px;padding:0 6px 0 18px!important}
+.pill:hover{background:#3a2c25!important}
+.pill i{width:32px;height:32px;border-radius:50%;background:var(--red);display:grid;place-items:center;transition:transform .35s var(--e)}
+.pill:hover i{transform:rotate(-45deg)}
+.pill svg{width:16px;height:16px}
+.pill:active{transform:scale(.97)}
+.cta{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px}
+.btn{display:inline-flex;align-items:center;gap:12px;min-height:52px;padding:0 8px 0 22px;border-radius:99px;background:var(--ink);color:var(--paper);text-decoration:none;font-weight:600;transition:background .2s,transform .15s}
+.btn:hover{background:#3a2c25}.btn:active{transform:scale(.97)}
+.btn i{width:38px;height:38px;border-radius:50%;background:var(--red);display:grid;place-items:center;transition:transform .35s var(--e)}
+.btn:hover i{transform:translateY(3px)}
+.btn svg{width:18px;height:18px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+p{text-wrap:pretty}
+/* sign */
+#contact{overflow:hidden}
+.sign{position:relative;z-index:1;align-self:end;margin-bottom:-158px;width:100%;transform:translateY(105%) rotate(4deg);transition:transform 1s cubic-bezier(.34,1.4,.64,1);transform-origin:50% 100%;pointer-events:none}
+.sign.up{transform:translateY(0) rotate(-3deg)}
+.sign svg{width:100%;height:auto;display:block;overflow:visible}
+#contact .in{position:relative;z-index:2}
+#mark{position:absolute;z-index:1;top:0;right:max(clamp(16px,4vw,56px),calc((100% - 1240px)/2 - 10px));width:clamp(190px,21vw,300px);height:auto;overflow:visible;pointer-events:none}
+#mark path{fill:none;stroke:var(--red);stroke-width:13;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.7s cubic-bezier(.6,0,.2,1)}
+#mark g{opacity:0;transform:scale(.6);transform-origin:150px 104px;transition:opacity .2s 1.35s,transform .5s cubic-bezier(.34,1.56,.64,1) 1.35s}
+#mark.up path{stroke-dashoffset:0}#mark.up g{opacity:1;transform:none}
+.mail{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin:0 0 18px}
+.mail a{font-weight:600;font-size:clamp(18px,1.9vw,26px);text-decoration:underline;text-decoration-color:var(--red);text-decoration-thickness:3px;text-underline-offset:7px;overflow-wrap:anywhere;min-height:44px;display:inline-flex;align-items:center}
+.mail button{min-height:44px;min-width:92px;padding:0 18px;border-radius:99px;border:0;background:var(--red);color:var(--ink);font-weight:600;cursor:pointer;transition:background .2s,transform .15s}
+.mail button:hover{background:var(--paper)}.mail button:active{transform:scale(.97)}
+
+/* contact */
+#contact{background:var(--ink);color:var(--paper);padding:clamp(64px,10vw,120px) clamp(16px,4vw,56px) 40px;position:relative}
+#contact .in{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) clamp(150px,18vw,240px);gap:32px;align-items:end}
+#contact h2{margin-bottom:28px!important}
+#contact h2{margin:0;font-weight:900;font-stretch:62%;text-transform:uppercase;font-size:clamp(52px,9vw,128px);line-height:.88;color:var(--red)}
+#contact .txt p{margin:0 0 20px;color:#E9DAD1;max-width:24em}
+#contact .row{display:flex;flex-wrap:wrap;gap:10px}
+#contact .row a{min-height:48px;display:inline-flex;align-items:center;padding:0 20px;border-radius:99px;border:2px solid #FFF8F44d;text-decoration:none;font-weight:600;transition:border-color .2s,background .2s}
+#contact .row a:hover{border-color:var(--paper);background:#FFF8F414}
+#contact small{display:block;margin-top:14px;color:#BFAEA4;font-size:13px}
+footer{max-width:1240px;margin:72px auto 0;display:flex;justify-content:flex-start;column-gap:40px;gap:16px;flex-wrap:wrap;color:#BFAEA4;font-size:14px;border-top:1px solid #FFF8F426;padding-top:20px}
+
+html{overflow-x:clip}html.lock,html.lock body{overflow:hidden}
+@media (max-width:760px){
+ #contact .in{grid-template-columns:minmax(0,1fr) 120px;gap:12px}
+ #contact .txt{grid-column:1/-1}
+ .sign{grid-column:2;margin-top:24px}
+ #mark{display:none}
+ footer{padding-right:130px}
+ nav{padding-inline:16px}
+ .links{gap:0}.links a{padding:0 9px}
+ .links .pill{padding:0 14px!important;margin-left:5px}.pill i{display:none}
+ .logo{font-size:23px;gap:6px}.logo svg{width:27px;height:27px}
+}
+@media (prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation:none!important;transition:none!important}
+ html{scroll-behavior:auto}#mark path{stroke-dashoffset:0!important}.sign{transform:rotate(-3deg)}
+}
+footer a{color:inherit;text-underline-offset:4px;min-height:24px}footer a:hover{color:var(--paper)}
+.links a[aria-current=page]:not(.pill){background:#1F161212}
+.links a,.btn,footer a{white-space:nowrap}
+h1,h2,h3{text-wrap:balance}
+@view-transition{navigation:auto}
+
+/* the two ways into a project: read the case, or open the real thing */
+.gos{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 0}.gos a{min-height:48px;padding:0 20px;border-radius:99px;border:2px solid var(--ink);display:inline-flex;align-items:center;gap:9px;font-weight:700;font-size:17px;text-decoration:none;white-space:nowrap;transition:background .2s,color .2s,transform .15s;touch-action:manipulation}.gos .more{background:var(--ink);color:var(--paper)}.gos .live{background:none;color:var(--ink)}.gos svg{width:16px;height:16px;flex:none}.gos a:active{transform:scale(.97)}
+@media (hover:hover){.gos a:hover{background:var(--red);border-color:var(--red);color:var(--ink)}}
+
+/* devices: drawn once here, so every screen sits in the machine it was made for */
+.mac{display:block;position:relative;width:100%;container-type:inline-size;padding-bottom:3.4%}
+.mac .lid{display:block;position:relative;width:86%;margin:0 auto;padding:1.15cqw 1.15cqw 1.5cqw;background:#1F1612;border-radius:2.1cqw 2.1cqw .5cqw .5cqw;box-shadow:inset 0 0 0 .16cqw #57483f,0 2.6cqw 5cqw -3cqw #1F1612b3}
+.mac .lid::before{content:"";position:absolute;z-index:1;top:.42cqw;left:50%;width:.36cqw;aspect-ratio:1;margin-left:-.18cqw;border-radius:50%;background:#6d5c52}
+.mac img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:50% 0;border-radius:.9cqw .9cqw .1cqw .1cqw;box-shadow:none!important;background-color:#FFF8F4}
+.mac::before{content:"";position:absolute;z-index:1;left:0;right:0;bottom:1.05cqw;height:1.9cqw;border-radius:.3cqw .3cqw 2.4cqw 2.4cqw/.3cqw .3cqw 1.7cqw 1.7cqw;background:linear-gradient(#efe3da,#d8c6ba 45%,#a8958a);box-shadow:0 1.7cqw 2.2cqw -1cqw #1F161299}
+.mac::after{content:"";position:absolute;z-index:2;left:43.5%;width:13%;bottom:2.35cqw;height:.6cqw;border-radius:0 0 .7cqw .7cqw;background:#b9a69a}
+.tel{display:block;position:relative;width:100%;container-type:inline-size}
+.tel>span{display:block;padding:2.9cqw;background:#1F1612;border-radius:14.5cqw;box-shadow:inset 0 0 0 .7cqw #57483f,0 8cqw 14cqw -8cqw #1F1612b3}
+.tel img{display:block;width:100%;height:auto;aspect-ratio:390/844;object-fit:cover;object-position:50% 0;border-radius:11.8cqw;box-shadow:none!important;border:0;background-color:#FFF8F4}
+.duo{position:relative;display:block}.duo .mac{width:94%}.duo .tel{position:absolute;right:0;bottom:-3%;width:19%;z-index:3}
+.duo.l .mac{margin-left:auto}.duo.l .tel{right:auto;left:0}
+/* an app: three phones side by side, the middle one forward */
+.trio{display:flex;justify-content:center;align-items:center;width:100%}
+.trio .tel{width:31%;flex:none}.trio .tel:nth-child(2){z-index:2;width:36%;margin:0 -4%}
+/* a path through an app: phones on the red line */
+.path{list-style:none;margin:36px 0 0;padding:0 0 14px;display:flex;gap:clamp(20px,2.4vw,36px);overflow-x:auto;scroll-snap-type:x proximity;scrollbar-color:var(--red) #1F16121a;scrollbar-width:thin}
+.path li{flex:0 0 clamp(204px,20vw,250px);scroll-snap-align:start;position:relative;padding-top:56px}
+.path li::before{content:"";position:absolute;top:16px;left:0;right:calc(-1*clamp(20px,2.4vw,36px));height:7px;background:var(--red)}.path li:last-child::before{right:50%}.path li:first-child::before{left:50%}
+.path li::after{content:"";position:absolute;z-index:1;top:9px;left:50%;width:20px;height:20px;margin-left:-10px;background:var(--red);transform:rotate(45deg)}
+.path p{margin:18px 0 0;font-size:17px;line-height:1.4}.path:focus-visible{outline-offset:6px}
+
+#lost{min-height:100svh;max-width:1352px;margin:0 auto;padding:110px clamp(16px,4vw,56px) 60px;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:32px;align-items:center}
+h1{margin:0;font-weight:900;font-stretch:62%;text-transform:uppercase;font-size:clamp(64px,11vw,176px);line-height:.86}#lost p{font-size:20px;margin:24px 0 28px}
+.line{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-decoration-color:var(--red);text-decoration-thickness:2px;text-underline-offset:6px}
+#bird{border:0;background:none;cursor:pointer;padding:0}#bird svg{width:100%;height:auto;display:block;overflow:visible}
+@media (max-width:760px){#lost{grid-template-columns:minmax(0,1fr)}#bird{max-width:260px}}
+</style>
 </head>
 <body class="lost">
 <a class="skip" href="#main">Skip to content</a>
@@ -46,7 +156,7 @@
   <path d="M118 196 Q112 186 120 180 Q128 178 130 188 M128 192 Q126 180 136 180 Q144 182 142 194 M140 196 Q140 184 150 186 Q156 190 152 200" fill="#FFF8F4" stroke="#1F1612" stroke-width="2.4" stroke-linejoin="round"/>
  </svg></div>
  </div>
- <footer><span>Ahmed Gamal, product designer</span><span>Cairo, Egypt</span><a href="work.html">Work</a><a href="about.html">About</a><a href="start.html">Start a project</a></footer>
+ <footer><span>Ahmed Gamal, product designer</span><span>Egypt</span><a href="work.html">Work</a><a href="about.html">About</a><a href="start.html">Start a project</a></footer>
 </section>
 
 <script src="crew.js"></script>

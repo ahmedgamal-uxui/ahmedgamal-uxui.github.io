@@ -38,12 +38,12 @@ inp.addEventListener('input',()=>move(+inp.value));
 sun.addEventListener('touchstart',e=>e.preventDefault(),{passive:false});let drag=false;const at=e=>{const m=svg.getScreenCTM().inverse(),p=new DOMPoint(e.clientX,e.clientY).matrixTransform(m);move(5+(p.x-50)/650*14.6)};
 sun.addEventListener('pointerdown',e=>{drag=true;sun.setPointerCapture(e.pointerId);e.preventDefault()});sun.addEventListener('pointermove',e=>drag&&at(e));['pointerup','pointercancel'].forEach(k=>sun.addEventListener(k,()=>drag=false));
 function land(){step=1;birdG.style.display='';bx=-60;by=110;fly=1;if(still){[bx,by]=sit();shade=1;fly=0;bird.pose(.02,false);birdG.setAttribute('transform',`translate(${bx} ${by}) scale(1.02)`);paint();run()}
- phone(1);say(tx,'Panel 1 has stopped','The app says which panel needs you, in one line at the top.',[['What now?','help','hot']])}
-const shoo=()=>{if(step!==1&&step!==2)return;step=3;shade=0;bird.hop();fly=2;paint();if(still){fly=0;birdG.style.display='none'}run();phone(0);say(tx,'Back to work','No engineer, no bill. If that fails, the same screen books a repair.',[['See a real repair','path','hot'],['Play again','again','o']])};
+ phone(1);say(tx,'Panel 1 has stopped','The alert sits at the top of the screen and names the panel.',[['What now?','help','hot']])}
+const shoo=()=>{if(step!==1&&step!==2)return;step=3;shade=0;bird.hop();fly=2;paint();if(still){fly=0;birdG.style.display='none'}run();phone(0);say(tx,'Back to work','Fixed without an engineer. If it wasn\'t, the same screen leads to a repair.',[['See a real repair','path','hot'],['Play again','again','o']])};
 tap(birdG,'Shoo the pigeon off panel 1',shoo);
 const go={noon(){let a=h;if(still){move(12.05);return}const q=loop(dt=>{a+=dt*4;move(Math.min(a,12.05));return a<12.05&&step===0});q()},
- help(){step=2;phone(2);say(tx,'Try the easy fix','Before it calls an engineer, the app asks: is something blocking the light?',[['Shoo the pigeon','shoo','hot']])},shoo,
+ help(){step=2;phone(2);say(tx,'Try the easy fix','Before you book an engineer, the app suggests checking for shade or dirt.',[['Shoo the pigeon','shoo','hot']])},shoo,
  path(){document.querySelector('#repair').scrollIntoView({behavior:still?'auto':'smooth'})},again(){step=0;shade=0;birdG.style.display='none';fly=0;intro();move(7.5);run()}};
-const intro=()=>{phone(0);say(tx,'You move the sun','Drag it. The app shows what the panels make and what the home uses.',[['Take it to noon','noon','hot']])};
+const intro=()=>{phone(0);say(tx,'You move the sun','Drag the sun to compare what the panels make with what the home uses.',[['Take it to noon','noon','hot']])};
 intro();on(tx,go);paint();run();
 }
