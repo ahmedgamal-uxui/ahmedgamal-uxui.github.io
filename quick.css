@@ -1,0 +1,29 @@
+/* me in 30 seconds: five slides, six seconds each, and the red line is the clock */
+#quick{position:fixed;inset:0;z-index:90;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;background:var(--bg);color:var(--ink);overflow:hidden}
+#quick::backdrop{background:var(--ink)}
+.qs{position:absolute;inset:0;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr);align-items:center;gap:clamp(24px,5vw,90px);padding:96px clamp(20px,6vw,104px) 104px;background:var(--b);color:var(--c);visibility:hidden}
+.qs.was{visibility:visible}.qs.on{visibility:visible;z-index:2;animation:qin .75s cubic-bezier(.6,0,.15,1)}
+@keyframes qin{from{clip-path:circle(0 at var(--x,8%) 26px)}to{clip-path:circle(150vmax at var(--x,8%) 26px)}}
+.qs h2{margin:0;font-weight:900;font-stretch:62%;text-transform:uppercase;font-size:clamp(46px,min(7vw,13svh),124px);line-height:.88}
+.qs p{margin:22px 0 0;font-size:clamp(18px,1.6vw,23px);line-height:1.42;max-width:26em}
+.qs .v{min-width:0}.qs.on .v{animation:qv .9s cubic-bezier(.16,1,.3,1) .12s backwards}@keyframes qv{from{transform:translateY(9%) rotate(2deg)}}
+.qs .trio{max-width:min(100%,86svh);margin:0 auto}.qs .mac{max-width:min(100%,112svh);margin:0 auto}
+.qs.dk .mac .lid,.qs.dk .tel>span{box-shadow:inset 0 0 0 .22cqw #8b776c}
+.qroad{list-style:none;margin:0;padding:0;position:relative}.qroad li{font-weight:900;font-stretch:62%;text-transform:uppercase;font-size:clamp(34px,min(5vw,10svh),84px);line-height:1;padding:.16em 0 .16em 1.1em;position:relative}
+.qroad li::before{content:"";position:absolute;left:.14em;top:0;bottom:0;width:.12em;background:var(--red)}.qroad li:first-child::before{top:50%}.qroad li:last-child::before{bottom:50%}
+.qroad li::after{content:"";position:absolute;left:0;top:50%;width:.4em;height:.4em;margin-top:-.2em;background:var(--red);transform:rotate(45deg)}
+.qacts{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}.qacts>*{min-height:54px;display:inline-flex;align-items:center;padding:0 24px;border-radius:99px;font-weight:600;text-decoration:none;border:2px solid currentColor;background:none;color:inherit;cursor:pointer;transition:background .2s,color .2s,transform .15s}
+.qacts>*:first-child{background:var(--paper);color:var(--ink);border-color:var(--paper)}.qacts>*:active{transform:scale(.97)}.qacts>*:hover{background:var(--red);border-color:var(--red);color:var(--ink)}
+.qmail{overflow-wrap:anywhere}
+.qtop{position:absolute;z-index:5;inset:0 0 auto;display:flex;align-items:center;gap:6px;padding:14px clamp(12px,2vw,28px);color:var(--c);transition:color .3s}
+.qtop .seg{flex:1;height:44px;border:0;background:none;padding:0;cursor:pointer;display:grid;align-items:center;color:inherit}
+.seg i{display:block;height:7px;border-radius:9px;background:color-mix(in srgb,currentColor 24%,transparent);overflow:hidden}.seg i::after{content:"";display:block;height:100%;border-radius:9px;background:var(--t);transform:scaleX(var(--p,0));transform-origin:0 50%}
+.qb{width:48px;height:48px;flex:none;border-radius:50%;border:0;background:none;color:inherit;display:grid;place-items:center;cursor:pointer;transition:background .2s,transform .15s}.qb:hover{background:color-mix(in srgb,currentColor 14%,transparent)}.qb:active{transform:scale(.93)}
+.qb svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.qnav{position:absolute;z-index:5;left:clamp(12px,5vw,92px);bottom:24px;display:flex;align-items:center;gap:4px;color:var(--c)}
+.qnav .n{font-weight:600;font-variant-numeric:tabular-nums;padding:0 10px;min-width:9.5em}
+#quick :focus-visible{outline-color:currentColor}
+.pp .pl2{display:none}.pp.off .pl2{display:block}.pp.off .pa2{display:none}
+@media (max-width:760px),(max-aspect-ratio:1/1){.qs{grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);gap:22px;padding:84px clamp(20px,6vw,60px) 84px}.qs h2{font-size:clamp(44px,min(10vw,7.4svh),92px)}.qs p{margin-top:14px;font-size:clamp(18px,2.7vw,24px)}.qs .v{align-self:center;width:100%}.qs .trio{width:108%;margin-left:-4%;max-width:calc(100% + 8%)}.qs .mac,.qs .duo{width:106%;max-width:none;margin-left:-3%}.qs .duo .mac{width:auto;margin-left:0}.qs .qroad li{font-size:clamp(40px,9vw,84px)}.qs.end{grid-template-rows:auto auto;align-content:space-evenly}.qnav{left:10px;bottom:14px}}
+@media (max-width:760px) and (max-height:700px){.qs .trio{width:76%;margin:0 auto}.qs p{font-size:17px}}
+@media (max-height:600px) and (min-width:761px){.qs{padding-block:70px 76px}}

@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="canonical" href="https://ahmedgamal2883.github.io/atyaf.html">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ahmedgamal2883.github.io/atyaf.html">
+<meta property="og:title" content="Atyaf, a case study by Ahmed Gamal">
+<meta property="og:description" content="A product design case study. Atyaf is a web app that checks what every ad platform claims against a small store's real orders. The page covers the problem, the research, a credit model you can switch, three decisions with what was given up for each, and a usability test including what failed.">
+<meta property="og:image" content="https://ahmedgamal2883.github.io/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#FAEDE6">
+<title>Atyaf, a case study by Ahmed Gamal</title>
+<meta name="description" content="A product design case study. Atyaf is a web app that checks what every ad platform claims against a small store's real orders. The page covers the problem, the research, a credit model you can switch, three decisions with what was given up for each, and a usability test including what failed.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Crect width='30' height='30' rx='7' fill='%23FAEDE6'/%3E%3Cpath d='M5 24C10 6 20 6 25 24' fill='none' stroke='%23F0420E' stroke-width='4' stroke-linecap='round'/%3E%3Crect x='11' y='6' width='8' height='8' fill='%23FFF8F4' stroke='%231F1612' stroke-width='2.4'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="dev.css">
+<link rel="stylesheet" href="case.css">
+<link rel="stylesheet" href="pen.css">
+<link rel="stylesheet" href="play.css">
+</head>
+<body class="work">
+<a class="skip" href="#main">Skip to content</a>
+<nav aria-label="Main">
+ <a class="logo" href="index.html" aria-label="Ahmed Gamal, home"><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M4 22 C10 4, 20 4, 26 22" fill="none" stroke="#F0420E" stroke-width="3.5" stroke-linecap="round"/><line x1="15" y1="9" x2="27" y2="5" stroke="#1F1612" stroke-width="1.6"/><circle cx="27" cy="5" r="2.4" fill="#1F1612"/><rect x="11.5" y="5.5" width="7" height="7" fill="#FFF8F4" stroke="#1F1612" stroke-width="2"/></svg> ahmed</a>
+ <div class="links"><a href="work.html" aria-current=page>Work</a><a href="about.html">About</a><a class="pill" href="start.html">Let's talk <i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6" fill="none" stroke="#1F1612" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></i></a></div>
+</nav>
+<main id="main">
+<header class="top ink">
+ <div class="in">
+  <h1>Which ads really make money?</h1>
+  <p class="lead">Small shops can't tell. Atyaf checks every ad against real orders and gives them the answer.</p>
+  <p class="tgo"><a class="pb" href="https://www.behance.net/gallery/258108571/Atyaf-(-UXUI-case-study-)" target="_blank" rel="noopener">See it on Behance <svg viewBox="0 0 18 18" aria-hidden="true"><path d="M4 14 14 4M7 4h7v7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="vh"> (new tab)</span></a></p>
+  <dl class="facts"><div><dt>My part</dt><dd>Product designer</dd></div><div><dt>What it is</dt><dd>Web app case study, 2026</dd></div><div><dt>Made</dt><dd>50+ screens, light and dark</dd></div><div><dt>Tested</dt><dd>21 of 25 tasks, no help</dd></div></dl>
+ </div>
+ <div class="cover"><span class="mac"><span class="lid"><img src="img/s/atyaf-dash.webp" srcset="img/s/atyaf-dash.webp 900w, img/atyaf-dash.webp 1624w" sizes="(max-width:760px) 90vw, 640px" width="1624" height="1015" alt="Atyaf overview. The title reads: Meta now costs 41% more per new customer. Below it, revenue, ad spend and three changes waiting for a decision." style="background:url(data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAAAQAgCdASoQAAoABABoJbACdAD1eD9hCgoAAP7v4ulVLNL+w/pyzGH38YaZ+MT2L0U8KSBAgff3tryoFJwYtVBX1+InaC3UAAA=) 0 0/cover" fetchpriority="high"></span></span></div>
+</header>
+<section class="s b play" id="problem" data-b="I only wanted bread."><div class="in" data-shop="case"></div></section>
+<section class="s p play" id="overview" data-b="Tap the dots. I did."><div class="in" ></div></section>
+<section class="s k play" id="decisions" data-b="No pressure. It is only your money."><div class="in" ></div></section>
+<section class="s r play" id="test" data-b="Those are my cousins."><div class="in" ></div></section>
+<section class="s p" data-b="I counted them. Then I lost count." id="screens"><div class="in">
+<div class="hd"><h2>50+ screens, light and dark</h2><p>Empty, loading and error states too.</p></div><div class="wall"><img src="img/s/wall-atyaf.webp" srcset="img/s/wall-atyaf.webp 1300w, img/wall-atyaf.webp 2400w" sizes="(max-width:1300px) 84vw, 1100px" width="2400" height="966" alt="A wall of forty Atyaf screens, each one split between light and dark" style="background:url(data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAACQAgCdASoQAAYABABoJQBOkBw//EuAfYAOdOAQAADOOr9Bvxgll+/635B2dpRadkwbKbRPKLFZzz6Jo7cmBnlrrYyW2D5ADdlct3bwqHm+4gAA) 0 0/cover" loading="lazy" decoding="async"></div>
+</div></section>
+<section class="rest" id="more"><div class="in"><div><h2>Want the details?</h2><p>The research, what failed, and what I threw away.</p></div><button type="button" class="pb hot" aria-expanded="false" aria-controls="long">Open 13 more slides</button></div></section>
+<div id="long" hidden>
+<section class="s w" id="sunday"><div class="in">
+<div class="hd"><h2>Sunday night is spreadsheet night</h2><p>What one budget decision costs Nourhan, one of the two people I designed for.</p></div>
+<ul class="trip"><li><b>5</b><p>logins, one for each place that keeps numbers.</p></li><li><b>40</b><p>minutes of copy and paste into one sheet.</p></li><li><b>2</b><p>hours to reach a guess about next week's budget.</p></li></ul>
+</div></section>
+<section class="s k" id="research"><div class="in">
+<div class="a e"><div><h2 class="m">32 of 42 can't trust their own numbers</h2><p>I surveyed 42 store owners and media buyers, then interviewed five. Four of the five asked for a next step, not a chart.</p></div><div class="peo" role="img" aria-label="42 people, 32 of them marked"><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+</div></section>
+<section class="s p" id="themes"><div class="in">
+<div class="hd"><h2 class="m">Four themes became four parts</h2><p>I sorted 86 notes. The groups became the product.</p></div>
+<ul class="tab"><li><b>One view that matches real sales</b><span>Every claim is checked against orders.</span></li><li><b>Attribution and Compare</b><span>Put two channels side by side.</span></li><li><b>An overview you read in a glance</b><span>The title says what changed.</span></li><li><b>Alerts that end in an action</b><span>What happened, and what to do.</span></li></ul>
+</div></section>
+<section class="s r" id="model"><div class="in">
+<div class="hd"><h2 class="m">One $64 order, four ways to split it</h2><p>Meta, then Google, then an email. Who gets the credit? Switch the model.</p></div><div class="split" id="split"></div>
+</div></section>
+<section class="s b" id="titles"><div class="in">
+<div class="a"><div><h2 class="m">Titles say the finding</h2><p>&ldquo;Google earns most when credit is checked against real orders&rdquo; reads in a second.</p><p class="gave"><b>Gave up simple titles.</b> Live ones are harder to build.</p></div><div class="over"><span class="fr"><img src="img/s/sheet-attribution.webp" srcset="img/s/sheet-attribution.webp 800w, img/sheet-attribution.webp 1220w" sizes="(max-width:1300px) 84vw, 1100px" width="1220" height="570" alt="Attribution page titled: Google earns most when credit is checked against real orders. Below it, every channel with what the platform says next to what the store saw." style="background:url(data:image/webp;base64,UklGRiwAAABXRUJQVlA4ICAAAACwAQCdASoQAAcABABoJaQAAxf8AnQgAP7yDfDd5AAAAA==) 0 0/cover" loading="lazy" decoding="async"></span></div></div>
+</div></section>
+<section class="s w" id="setup"><div class="in">
+<div class="a f"><div><span class="mac"><span class="lid"><img src="img/s/atyaf-setup.webp" srcset="img/s/atyaf-setup.webp 900w, img/atyaf-setup.webp 1366w" sizes="(max-width:760px) 90vw, 640px" width="1366" height="854" alt="Setup step three of four: How should credit be split? Four choices, with a real order shown beside them." style="background:url(data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADQAQCdASoQAAoABABoJbAAAudeOQrDzAD+83UXqKYPL6oghFOGjBlkythGEwD4lKVV7Lbfc0nG+39rdPcq2H/2lqKeBzQ/AAA=) 0 0/cover" loading="lazy" decoding="async"></span></span></div><div><h2 class="m">Four models, not seven</h2><p>Setup explains each one on the store's own order.</p><p class="gave"><b>Gave up the niche models.</b> A custom one waits in Settings.</p></div></div>
+</div></section>
+<section class="s k" id="ask"><div class="in">
+<div class="hd"><h2 class="m">Ask it why</h2><p>Every answer shows its numbers. If a sale can't be traced, it says so.</p></div><span class="fr"><img src="img/s/cut-ask.webp" srcset="img/s/cut-ask.webp 640w, img/cut-ask.webp 1018w" sizes="(max-width:1300px) 84vw, 1100px" width="1018" height="499" alt="Ask about your numbers. Question: why did ROAS drop? Answer: mostly Meta, with the three numbers that show it, and more questions to tap." style="background:url(data:image/webp;base64,UklGRjIAAABXRUJQVlA4ICYAAACwAQCdASoQAAgABABoJaQAAxf8BwAAAP7zizV5gq0/Wmv/AAAAAA==) 0 0/cover" loading="lazy" decoding="async"></span>
+</div></section>
+<section class="s w" id="scores"><div class="in">
+<h2 class="m" style="margin-bottom:.5em">Task by task</h2><div class="test"><div class="score"><b>21<span>/25</span></b><p>tasks done with no help, on the first try.</p></div><div class="tw"><table id="tasks"></table><p class="key"><span><u class="a"></u>Done alone</span><span><u class="h"></u>Needed a hint</span><span><u class="g"></u>Gave up</span></p></div></div>
+</div></section>
+<section class="s p" id="failed"><div class="in">
+<h2 style="margin-bottom:.45em">Two things failed</h2><div class="fix"><div><h3>Journeys were hard to find</h3><p>Two people looked for an order in the wrong table.</p><p class="gave"><b>Changed.</b> Channel pages now link to the journey.</p></div><div><h3>&ldquo;Data-driven&rdquo; wasn't clear</h3><p>One person couldn't say what the split was based on.</p><p class="gave"><b>Changed.</b> Each model has one plain line.</p></div></div>
+</div></section>
+<section class="s r" id="map"><div class="in">
+<div class="hd"><h2>843 links, no dead ends</h2><p>Each line on the map is a real link in the Figma prototype.</p></div><span class="fr map"><img src="img/s/map-atyaf.webp" srcset="img/s/map-atyaf.webp 1100w, img/map-atyaf.webp 2000w" sizes="(max-width:1300px) 84vw, 1100px" width="2000" height="1385" alt="The prototype map: rows of screens from landing to settings, joined by orange lines" style="background:url(data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADwAQCdASoQAAsABABoJZwC7AEKms8XpJAA/upTVGlhibOL2tJgrACTfqyg5r6LLQZ1zmid6J+66RTBdmFQ6pzQqyYkLLN/F3NXuezZo/gAAA==) 0 0/cover" loading="lazy" decoding="async"></span>
+</div></section>
+<section class="s b" id="dropped"><div class="in">
+<div class="hd"><h2 class="m">What I threw away</h2><p>Four changes that made it better.</p></div>
+<ul class="tab"><li><b>Navy and teal</b><span>The first colours. Orange took over.</span></li><li><b>Dark mode first</b><span>Light came first in the end.</span></li><li><b>A seventh page</b><span>Six places now hold everything.</span></li><li><b>The model dropdown</b><span>The choice moved into the open.</span></li></ul>
+</div></section>
+<section class="s w" id="system"><div class="in">
+<div class="a"><div><h2 class="m">One set of variables</h2><p>Change the mode, and every component follows.</p></div><div><span class="mac"><span class="lid"><img src="img/s/atyaf-themes.webp" srcset="img/s/atyaf-themes.webp 900w, img/atyaf-themes.webp 1519w" sizes="(max-width:760px) 90vw, 640px" width="1519" height="949" alt="The overview page split down the middle, light on the left and dark on the right" style="background:url(data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADQAQCdASoQAAoABABoJbACdADdDcYTsAD+7+LpVSzS/1tqYSm1RaKEudIl1dWBBMDUW8dLgN9AAem2af9hJ5RX7Vgse3cG2fFKIAAA) 0 0/cover" loading="lazy" decoding="async"></span></span></div></div><ul class="nums" style="margin-top:clamp(36px,4vw,60px)"><li><b>65</b><span>base values</span></li><li><b>46</b><span>named by what they do</span></li><li><b>26</b><span>components</span></li><li><b>17</b><span>patterns, used 139 times</span></li></ul>
+</div></section>
+<section class="s k" id="landing"><div class="in">
+<div class="a f"><div><span class="fr"><img src="img/s/sheet-landing.webp" srcset="img/s/sheet-landing.webp 800w, img/sheet-landing.webp 1500w" sizes="(max-width:1300px) 84vw, 1100px" width="1500" height="1025" alt="Atyaf landing page: See which ads really make you money, not the ones that only claim it" style="background:url(data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADQAQCdASoQAAsABABoJbACdADyaNKawAD+8eDF+8zrY7uuLKLMbMd6afzzYOX/zwwlv+3M2U+GuJcoG2zD1oX0RJocSvjuPEe3gAAA) 0 0/cover" loading="lazy" decoding="async"></span></div><div><h2 class="m">The landing page proves it first</h2><p>Three apps claim one $64 order. Atyaf counts it once.</p><p><a class="link" href="https://www.behance.net/gallery/258108571/Atyaf-(-UXUI-case-study-)" target="_blank" rel="noopener" style="text-decoration-color:currentColor">See every screen on Behance<span class="vh"> (new tab)</span></a></p></div></div>
+</div></section>
+</div>
+<section class="flock" aria-label="Case studies"></section>
+<a class="nextp" href="coil.html"><span>Next case</span><b>COIL</b><i><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6" fill="none" stroke="#1F1612" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></i></a>
+</main>
+<section id="contact" aria-labelledby="ch">
+ <svg id="mark" viewBox="0 0 300 330" aria-hidden="true"><path pathLength="1" d="M38 -14 C 6 90 -22 300 26 306 C 78 312 74 104 150 104 C 222 104 236 226 262 306"/><g><line x1="150" y1="104" x2="262" y2="66" stroke="#FFF8F4" stroke-width="5"/><circle cx="262" cy="66" r="9" fill="#FFF8F4"/><rect x="133" y="87" width="34" height="34" fill="#1F1612" stroke="#FFF8F4" stroke-width="7"/></g></svg>
+ <div class="in">
+  <div class="txt">
+   <h2 id="ch">Got numbers that don't agree?</h2>
+   <p>Write me a line, and I'll get back to you.</p>
+   <div class="mail"><a href="mailto:ahmedgamal2883@gmail.com">ahmedgamal2883@gmail.com</a><button type="button" id="copy">Copy</button></div>
+   <div class="row"><a href="https://www.linkedin.com/in/ahmed-gamal-63b163388" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.behance.net/ahmed2883" target="_blank" rel="noopener">Behance</a></div>
+   <span class="vh" role="status" id="copied"></span>
+  </div>
+  <div class="sign" id="sign" aria-hidden="true"><svg viewBox="0 0 240 330">
+  <path d="M96 330 L104 250 Q106 236 120 236 L150 236 Q164 236 164 250 L170 330 Z" fill="#F0420E" stroke="#FFF8F4" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M104 262 Q136 270 164 262" fill="none" stroke="#FFF8F4" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M110 238 Q104 214 116 206 L118 196 Q120 186 130 188 L150 192 Q160 196 156 208 L156 238 Z" fill="#FFF8F4" stroke="#1F1612" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M132 150 L132 202" stroke="#FFF8F4" stroke-width="6" stroke-linecap="round"/>
+  <g transform="rotate(-4 120 90)"><rect x="10" y="10" width="220" height="150" rx="10" fill="#FFF8F4" stroke="#1F1612" stroke-width="2.4"/>
+  <text x="120" y="78" text-anchor="middle" font-family="Archivo,sans-serif" font-weight="900" font-stretch="62%" font-size="62" fill="#C93507">LET'S</text>
+  <text x="120" y="138" text-anchor="middle" font-family="Archivo,sans-serif" font-weight="900" font-stretch="62%" font-size="62" fill="#C93507">TALK</text></g>
+  <path d="M118 196 Q112 186 120 180 Q128 178 130 188 M128 192 Q126 180 136 180 Q144 182 142 194 M140 196 Q140 184 150 186 Q156 190 152 200" fill="#FFF8F4" stroke="#1F1612" stroke-width="2.4" stroke-linejoin="round"/>
+ </svg></div>
+ </div>
+ <footer><span>Ahmed Gamal, product designer</span><span>Cairo, Egypt</span><a href="work.html">Work</a><a href="about.html">About</a><a href="start.html">Start a project</a></footer>
+</section>
+
+<script src="pics.js"></script>
+<script src="crew.js"></script>
+<script src="pen.js"></script>
+<script src="play.js"></script>
+<script src="shop.js"></script>
+<script src="atyaf.js"></script>
+<script src="case.js"></script>
+<script src="base.js"></script>
+</body>
+</html>

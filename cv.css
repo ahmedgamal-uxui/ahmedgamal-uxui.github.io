@@ -1,0 +1,38 @@
+/* About: everything a recruiter checks, on one page */
+#top,#exp,#edu{max-width:1352px;margin:0 auto;padding-inline:clamp(16px,4vw,56px)}
+#top{padding-top:clamp(108px,14vh,150px);display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:32px clamp(24px,4vw,64px);align-items:center;min-height:min(100svh,900px);padding-bottom:56px}
+h1{margin:0;font-weight:900;font-stretch:62%;text-transform:uppercase;font-size:clamp(60px,9vw,144px);line-height:.86}
+.lead{margin:24px 0 0;font-size:clamp(19px,1.6vw,23px);line-height:1.42;max-width:30em}
+.glance{margin:30px 0 32px;border-top:2.4px solid var(--ink);max-width:640px}
+.glance div{display:grid;grid-template-columns:130px minmax(0,1fr);gap:16px;padding:11px 0;border-bottom:1.6px solid #1F161226}
+.glance dt{color:var(--mute)}.glance dd{margin:0;font-weight:600}
+.plain{padding:0 24px;border:0;cursor:pointer}
+.line{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-decoration-color:var(--red);text-decoration-thickness:2px;text-underline-offset:6px}.line:hover{color:var(--red-t)}
+#cvtext{display:block;width:100%;max-width:640px;margin-top:18px;border:2px solid var(--ink);border-radius:12px;background:var(--paper);padding:14px;font:15px/1.5 "Archivo",sans-serif;color:var(--ink)}#cvtext[hidden]{display:none}
+.low{position:relative;justify-self:end}
+.crt{margin:0;opacity:1;transform:none;width:clamp(280px,min(38vw,66svh),600px)}
+section h2{margin:0;font-weight:900;font-stretch:62%;text-transform:uppercase;font-size:clamp(48px,7vw,108px);line-height:.88}
+#exp{padding-block:clamp(56px,7vw,96px) clamp(80px,9vw,136px)}
+.jobs{list-style:none;margin:36px 0 0;padding:0}
+.jobs>li{display:grid;grid-template-columns:minmax(0,.32fr) minmax(0,1fr);gap:20px clamp(20px,4vw,64px);border-top:2.4px solid var(--ink);padding:26px 0 34px}
+.when{margin:0;font-weight:900;font-stretch:62%;text-transform:uppercase;font-size:clamp(28px,2.7vw,42px);line-height:.95;color:var(--red-t)}
+.jobs h3{margin:0;font-size:clamp(23px,2.3vw,33px);line-height:1.15;font-weight:700}.jobs h3+p{margin:4px 0 0;color:var(--mute)}
+.jobs ul{margin:16px 0 0;padding-left:20px;max-width:64ch}.jobs ul li{margin:6px 0}.jobs ul li::marker{color:var(--red)}
+#exp a,#edu a{text-decoration-color:var(--red);text-decoration-thickness:2px;text-underline-offset:4px}#exp a:hover{color:var(--red-t)}
+.sm{margin:28px 0 14px;font-size:21px}
+.interns{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.interns li{background:#F3D3C4;border-radius:16px;padding:20px 22px 22px}
+.interns b{display:block;font-weight:900;font-stretch:62%;text-transform:uppercase;font-size:38px;line-height:.95}.interns span{color:var(--mute)}.interns p{margin:10px 0 0}
+#skill{background:var(--red);padding:clamp(64px,8vw,112px) clamp(16px,4vw,56px)}#skill .in{max-width:1240px;margin:0 auto}
+#skill h2{max-width:9em}
+.proofs{list-style:none;margin:44px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px clamp(24px,4vw,56px)}
+.proofs li{border-top:2.4px solid var(--ink);padding-top:16px;display:flex;flex-direction:column;align-items:flex-start}
+.proofs h3{margin:0 0 6px;font-size:24px;line-height:1.15}.proofs p{margin:0 0 10px;font-weight:500}
+.proofs a{margin-top:auto;min-height:44px;display:inline-flex;align-items:center;font-weight:700;text-decoration-thickness:2px;text-underline-offset:5px}.proofs a:hover{text-decoration-thickness:4px}
+#skill :focus-visible{outline-color:var(--ink)}
+.tools{margin:44px 0 0;font-size:19px;font-weight:500}.tools b{margin-right:10px}
+#edu{padding-block:clamp(72px,9vw,128px)}
+.edu{list-style:none;margin:36px 0 0;padding:0}.edu li{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px clamp(20px,4vw,64px);align-items:baseline;border-top:1.6px solid #1F161240;padding:18px 0}
+.edu h3{margin:0;font-size:21px;line-height:1.25}.edu p{margin:0}
+@media (max-width:900px){#top{grid-template-columns:minmax(0,1fr);min-height:0}.low{justify-self:center}.crt{width:min(86vw,480px)}.proofs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:760px){.glance div{grid-template-columns:104px minmax(0,1fr)}.jobs>li,.edu li,.interns,.proofs{grid-template-columns:minmax(0,1fr)}.jobs>li{gap:10px}}

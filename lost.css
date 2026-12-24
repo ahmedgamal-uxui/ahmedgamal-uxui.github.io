@@ -1,0 +1,5 @@
+#lost{min-height:100svh;max-width:1352px;margin:0 auto;padding:110px clamp(16px,4vw,56px) 60px;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:32px;align-items:center}
+h1{margin:0;font-weight:900;font-stretch:62%;text-transform:uppercase;font-size:clamp(64px,11vw,176px);line-height:.86}#lost p{font-size:20px;margin:24px 0 28px}
+.line{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-decoration-color:var(--red);text-decoration-thickness:2px;text-underline-offset:6px}
+#bird{border:0;background:none;cursor:pointer;padding:0}#bird svg{width:100%;height:auto;display:block;overflow:visible}
+@media (max-width:760px){#lost{grid-template-columns:minmax(0,1fr)}#bird{max-width:260px}}

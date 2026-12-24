@@ -1,0 +1,21 @@
+/* devices: drawn once here, so every screen sits in the machine it was made for */
+.mac{display:block;position:relative;width:100%;container-type:inline-size;padding-bottom:3.4%}
+.mac .lid{display:block;position:relative;width:86%;margin:0 auto;padding:1.15cqw 1.15cqw 1.5cqw;background:#1F1612;border-radius:2.1cqw 2.1cqw .5cqw .5cqw;box-shadow:inset 0 0 0 .16cqw #57483f,0 2.6cqw 5cqw -3cqw #1F1612b3}
+.mac .lid::before{content:"";position:absolute;z-index:1;top:.42cqw;left:50%;width:.36cqw;aspect-ratio:1;margin-left:-.18cqw;border-radius:50%;background:#6d5c52}
+.mac img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:50% 0;border-radius:.9cqw .9cqw .1cqw .1cqw;box-shadow:none!important;background-color:#FFF8F4}
+.mac::before{content:"";position:absolute;z-index:1;left:0;right:0;bottom:1.05cqw;height:1.9cqw;border-radius:.3cqw .3cqw 2.4cqw 2.4cqw/.3cqw .3cqw 1.7cqw 1.7cqw;background:linear-gradient(#efe3da,#d8c6ba 45%,#a8958a);box-shadow:0 1.7cqw 2.2cqw -1cqw #1F161299}
+.mac::after{content:"";position:absolute;z-index:2;left:43.5%;width:13%;bottom:2.35cqw;height:.6cqw;border-radius:0 0 .7cqw .7cqw;background:#b9a69a}
+.tel{display:block;position:relative;width:100%;container-type:inline-size}
+.tel>span{display:block;padding:2.9cqw;background:#1F1612;border-radius:14.5cqw;box-shadow:inset 0 0 0 .7cqw #57483f,0 8cqw 14cqw -8cqw #1F1612b3}
+.tel img{display:block;width:100%;height:auto;aspect-ratio:390/844;object-fit:cover;object-position:50% 0;border-radius:11.8cqw;box-shadow:none!important;border:0;background-color:#FFF8F4}
+.duo{position:relative;display:block}.duo .mac{width:94%}.duo .tel{position:absolute;right:0;bottom:-3%;width:19%;z-index:3}
+.duo.l .mac{margin-left:auto}.duo.l .tel{right:auto;left:0}
+/* an app: three phones side by side, the middle one forward */
+.trio{display:flex;justify-content:center;align-items:center;width:100%}
+.trio .tel{width:31%;flex:none}.trio .tel:nth-child(2){z-index:2;width:36%;margin:0 -4%}
+/* a path through an app: phones on the red line */
+.path{list-style:none;margin:36px 0 0;padding:0 0 14px;display:flex;gap:clamp(20px,2.4vw,36px);overflow-x:auto;scroll-snap-type:x proximity;scrollbar-color:var(--red) #1F16121a;scrollbar-width:thin}
+.path li{flex:0 0 clamp(204px,20vw,250px);scroll-snap-align:start;position:relative;padding-top:56px}
+.path li::before{content:"";position:absolute;top:16px;left:0;right:calc(-1*clamp(20px,2.4vw,36px));height:7px;background:var(--red)}.path li:last-child::before{right:50%}.path li:first-child::before{left:50%}
+.path li::after{content:"";position:absolute;z-index:1;top:9px;left:50%;width:20px;height:20px;margin-left:-10px;background:var(--red);transform:rotate(45deg)}
+.path p{margin:18px 0 0;font-size:17px;line-height:1.4}.path:focus-visible{outline-offset:6px}

@@ -1,0 +1,14 @@
+/* one pen line across real wireframes: left of it, the finished screens */
+.two{position:relative;display:block}.two img+img{position:absolute;inset:0;height:100%;clip-path:inset(0 var(--c,100%) 0 0)}
+.pen{position:relative;--x:0px}
+.penline{position:absolute;z-index:4;top:-26px;bottom:-26px;left:0;width:6px;margin-left:-3px;border-radius:9px;background:var(--red);transform:translateX(var(--x));pointer-events:none;transition:opacity .3s}
+.penline svg{position:absolute;left:50%;top:44%;width:76px;height:76px;margin:-38px;overflow:visible}
+.strip{margin-top:34px;padding:26px 0;cursor:ew-resize;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.strip ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(10px,1.3vw,20px)}
+.strip p{margin:24px 0 0;font-size:16px;line-height:1.36}.strip .penline{top:0;bottom:auto;height:var(--h)}
+.strip input{position:absolute;left:0;top:0;width:100%;height:100%;margin:0;opacity:0;pointer-events:none}
+.strip input:focus-visible~.penline svg{outline:4px solid var(--ink);outline-offset:4px;border-radius:50%}
+.penkey{display:flex;justify-content:space-between;gap:20px;margin:0;font-weight:600;font-size:16px}
+@media (min-width:1100px){.strip{width:min(100% + 60px,calc(100vw - 420px))}}
+@media (max-width:760px){.strip ol{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 14px}.strip li:nth-child(n+3){display:none}}
+.two img{pointer-events:none;-webkit-user-drag:none}
